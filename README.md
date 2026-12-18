@@ -36,7 +36,7 @@ If not, fix your SSH key first (GitHub → Settings → SSH and GPG keys).
 1. On this repository's GitHub page, click **Fork** (top right).
 2. Click **Create fork**.
 
-You now have your own copy at `github.com/YOUR-USERNAME/ci-project`.
+You now have your own copy at `github.com/YOUR-USERNAME/ci-calculator`.
 
 ### Step 2: Enable the checks on your fork
 
@@ -48,8 +48,8 @@ On **your fork**, open the **Actions** tab and click
 On your fork, click **Code → SSH** and copy the address. Then:
 
 ```bash
-git clone git@github.com:YOUR-USERNAME/ci-project.git
-cd ci-project
+git clone git@github.com:YOUR-USERNAME/ci-calculator.git
+cd ci-calculator
 ```
 
 Replace `YOUR-USERNAME` with your GitHub username. The address must start with `git@github.com:`, not `https://`.
@@ -85,7 +85,7 @@ git push
 ### Step 6: Open the pull request
 
 1. Go to your fork on GitHub and click **Contribute → Open pull request**.
-2. Check the top line: the **base repository** is `honorezemagho/ci-project` (branch `main`)
+2. Check the top line: the **base repository** is `honorezemagho/ci-calculator` (branch `main`)
    and the **head repository** is your fork (branch `main`).
 3. Title: `Fix CI - Your Full Name`.
 4. Click **Create pull request**.
@@ -144,7 +144,7 @@ On your pull request, write this comment and click **Comment**:
 ## Checklist
 
 - [ ] I forked the repository and cloned **my fork** using SSH
-- [ ] My pull request goes from my fork to `honorezemagho/ci-project`
+- [ ] My pull request goes from my fork to `honorezemagho/ci-calculator`
 - [ ] My pull request has two commits (one for each fix)
 - [ ] **1 - Test add** is green ✅
 - [ ] **2 - Test multiply** is green ✅
@@ -155,8 +155,8 @@ On your pull request, write this comment and click **Comment**:
 | Problem | Solution |
 |---------|----------|
 | `Permission denied (publickey)` | Your SSH key is not set up. Run `ssh -T git@github.com` and fix it first. |
-| Git asks for a username and password | You cloned with HTTPS. Run `git remote set-url origin git@github.com:YOUR-USERNAME/ci-project.git` |
-| `git push` says permission denied to `honorezemagho/ci-project` | You cloned the original repository instead of your fork. Run the `git remote set-url` command above. |
+| Git asks for a username and password | You cloned with HTTPS. Run `git remote set-url origin git@github.com:YOUR-USERNAME/ci-calculator.git` |
+| `git push` says permission denied to `honorezemagho/ci-calculator` | You cloned the original repository instead of your fork. Run the `git remote set-url` command above. |
 | Nothing appears in the Actions tab of my fork | You did not enable Actions (Step 2). Enable it, then push a new commit. |
 | A check is still red after my fix | Click **Details**, read the message, fix `calculator.py`, then commit and push again. |
 
